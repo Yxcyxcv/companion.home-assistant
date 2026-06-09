@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "script",
+    "author": "",
+    "description": {
+        "": "Erzeugt einen Mini-E-Bass als Schluesselanhaenger (parametrisch)."
+    },
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}
