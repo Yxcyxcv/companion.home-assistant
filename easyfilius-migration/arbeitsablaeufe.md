@@ -41,6 +41,9 @@ Kette der wertschöpfenden Belege innerhalb Easyfilius 5:
 
 ### 2.2 Einkauf — IT-Scope *(aktueller Schwerpunkt)*
 
+> **Detaildokumentation:** siehe [`it-scope-einkauf.md`](./it-scope-einkauf.md)
+> (beobachteter Ablauf, Identifier, Bezugsquellen-Logik, API-Klärungsbedarf).
+
 - **Primär:** IT-Scope für Beschaffung / Preis- und Verfügbarkeitsabgleich.
 - **Alternativ:** direkte Distributoren-Portale, wenn Artikel/Konditionen in
   IT-Scope nicht abgebildet sind.
