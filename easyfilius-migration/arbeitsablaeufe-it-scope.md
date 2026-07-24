@@ -37,9 +37,29 @@ Kette: **Angebot → Auftrag → Rechnung** (+ Freischaltungen)
 4. **Rechnungserstellung** – easyfilius (idealerweise aus Auftrag übernommen)
 
 ### 2.2 Einkauf / Beschaffung
-- **IT-Scope** als primäres Portal (Preisvergleich, Verfügbarkeit, Bestellung)
+- **ITscope** als primäres Portal (Preisvergleich, Verfügbarkeit, Bestellung)
 - Fallback: direkte **Distributoren-Portale**
 - Schnittstelle zum Vertriebsprozess: Angebotskalkulation braucht aktuelle EK-Preise
+
+#### ITscope-Module (Stand unseres Portals, itscope.com)
+
+| Bereich | Modul | Relevanz für unsere Abläufe |
+|---------|-------|------------------------------|
+| Allgemein | Dashboard, Produkte, Produktkategorien, Produktvergleich | Produktsuche (> 7 Mio. Produkte), Vergleich vor Angebotserstellung |
+| Allgemein | Sammlungen | Produktlisten für wiederkehrende Angebote/Warenkörbe |
+| Allgemein | Partnernetzwerk, Mein Adressbuch | Lieferanten finden und verwalten |
+| **Einkauf** | Einkaufsboard | Zentrale Übersicht laufender Beschaffungen |
+| **Einkauf** | Bestellungen | Bestellabwicklung bei Distributoren |
+| **Verkauf** | Angebote, Verkaufsboard, Aufträge | ⚠️ Überschneidung mit easyfilius (dort führen wir Angebot/Auftrag/Rechnung) – Abgrenzung definieren |
+| **Verkauf** | Preiskalkulation | EK→VK-Kalkulation; Kandidat für Übernahme nach easyfilius 5 |
+| **Verkauf** | Portale | Kundensichtbare Produktportale |
+| Katalog | Produkt-Designer | Eigene Produktdatenpflege |
+
+**Wichtig für die Automatisierung:** ITscope hat auch eigene Verkaufsmodule
+(Angebote, Aufträge). Unser führendes System dafür bleibt easyfilius –
+ITscope dient primär Einkauf, Preisrecherche und Kalkulation. Zu klären:
+ITscope-API/Schnittstelle, um EK-Preise und Verfügbarkeiten direkt in die
+easyfilius-5-Angebotserstellung zu übernehmen (keine manuelle Doppelpflege).
 
 ### 2.3 Kommunikation
 | Kanal | System |
