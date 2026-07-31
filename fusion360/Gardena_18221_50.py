@@ -150,6 +150,9 @@ def run(context):
         cut.setAngleExtent(False, adsk.core.ValueInput.createByReal(2 * math.pi))
         revs.add(cut)
 
+        # Body nach den Schnitt-Features neu holen (alte Referenz kann ungültig sein)
+        body = root.bRepBodies.item(0)
+
         gewinde_flaeche = None
         for f in body.faces:
             g = f.geometry
@@ -159,10 +162,9 @@ def run(context):
 
         if gewinde_flaeche:
             threads = root.features.threadFeatures
-            tab = threads.threadDataQuery
-            thread_type = 'Whitworth Pipe Thread BSPP'
             try:
-                info = threads.createThreadInfo(True, thread_type, 'G3/4', '1')
+                info = threads.createThreadInfo(
+                    True, 'Whitworth Pipe Thread BSPP', 'G3/4', '1')
                 faces = adsk.core.ObjectCollection.create()
                 faces.add(gewinde_flaeche)
                 t_in = threads.createInput(faces, info)
